@@ -2,4 +2,7 @@
 <resources>
     <item name="timeInput" type="id">timeInput</item>
     <item name="resetButto" type="id">ResetBotton</item>
+    <item name="resetButton" type="id">resetbutton</item>
+    <item name="resultText" type="id">resultText</item>
+    <item name="suggestion" type="id">suggestion</item>
 </resources>
